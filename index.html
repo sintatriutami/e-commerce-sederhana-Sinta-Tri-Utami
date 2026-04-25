@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Sinta</title>
+  <style>body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    background: #f9fafb;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #4f46e5, #06b6d4);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe082;
+}
+
+/* HERO */
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #eef2ff, #e0f2fe);
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #555;
+}
+
+/* PRODUK */
+.produk {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    width: 220px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* BUTTON */
+button {
+    background: #22c55e;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* FOOTER */
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+    
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Toko Online Sinta</h1>
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#">Produk</a>
+    <a href="#">Kategori</a>
+    <a href="#">Keranjang</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Selamat Datang di Toko Online</h2>
+  <p>Temukan produk terbaik di sini!</p>
+  <button>Lihat Produk</button>
+</section>
+
+<section class="produk">
+  <div class="card">
+    <h3>kacamata</h3>
+    <p>Rp50.000</p>
+    <button>Tambah ke Keranjang</button>
+  </div>
+
+  <div class="card">
+    <h3>anting</h3>
+    <p>Rp75.000</p>
+    <button>Tambah ke Keranjang</button>
+  </div>
+
+  <div class="card">
+    <h3>topi</h3>
+    <p>Rp100.000</p>
+    <button>Tambah ke Keranjang</button>
+  </div>
+
+  <div class="card">
+    <h3>tas</h3></h3>
+    <p>Rp120.000</p>
+    <button>Tambah ke Keranjang</button>
+  </div>
+</section>
+
+<footer>
+  <p>Kontak: sinta@email.com</p>
+  <p>&copy; 2026 Toko Sinta</p>
+</footer>
+
+</body>
+</html>
